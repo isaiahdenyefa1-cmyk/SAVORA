@@ -1,0 +1,6 @@
+{
+  "name": "SAVORA — Fine Dining & Artisanal Delivery",
+  "description": "Premium restaurant ordering platform with interactive 3D hero food presentation, real-time order tracking, menu customization, Paystack payments, and full admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
